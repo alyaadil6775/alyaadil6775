@@ -1,19 +1,20 @@
-![Aly Aadil Salewala | JavaScript, React, Python and Java | GitSkins](./profile.svg)
+![Aly Aadil Salewala | Java, Python, JavaScript and React | GitSkins](./profile.svg)
 
 ## Software engineer · [LinkedIn](https://www.linkedin.com/in/aly-aadil-salewala)
 
-I build web applications for jewelry design and retail. My recent work focuses on 3D geometry, interactive product previews and catalog automation.
+I work in **Java, Python and JavaScript**. I like problems where a small detail changes the result, from how a sorting algorithm handles negative numbers to whether a model produces the same results twice.
 
-### [Dukaan Ring Studio](https://alyaadil6775.github.io/ring-builder/)
+### Java · Android and algorithms
 
-<a href="https://alyaadil6775.github.io/ring-builder/#/references"><img src="https://raw.githubusercontent.com/alyaadil6775/ring-builder/main/public/previews/layouts-solitaire.png" width="32%" alt="Solitaire ring"><img src="https://raw.githubusercontent.com/alyaadil6775/ring-builder/main/public/previews/layouts-three-stone.png" width="32%" alt="Three-stone ring"><img src="https://raw.githubusercontent.com/alyaadil6775/ring-builder/main/public/previews/layouts-halo.png" width="32%" alt="Halo ring"></a>
+I worked on the trip-planning logic for an Android app, including retrieving accommodation records from **Firebase**, validating check-in and checkout dates, and calculating how many vacation days a trip uses.
 
-I built a **React and Three.js** configurator that combines Blender models with geometry generated in the browser. One challenge was keeping stones clear of each other as the design changes. The placement code measures each stone and its holder at the selected height, then solves for the left and right sides independently.
+In a separate Java exercise, I worked on **LSD radix sort** for signed integers. I used 19 buckets to represent digits from −9 through 9, so each pass could handle negative and positive values together.
 
-[Design a ring](https://alyaadil6775.github.io/ring-builder/) · [Browse 54 designs](https://alyaadil6775.github.io/ring-builder/#/references) · [Source](https://github.com/alyaadil6775/ring-builder) · [Spacing tests](https://github.com/alyaadil6775/ring-builder/blob/main/tests/settingSpacing.test.mjs)
+### Python · Machine learning
 
-### [Saleh Jewelers](https://alyaadil6775.github.io/site/)
+For a team project on **news classification**, I documented a DistilBERT fine-tuning experiment across six configurations. My [merged pull request](https://github.com/hadimalik12/fake-news-classifier/pull/4) includes the training settings, validation predictions and checkpoint selection. A repeat run selected the same settings and reproduced the validation scores.
 
-I contributed to a jewelry storefront with a searchable watch catalog. A scheduled **GitHub Actions** workflow runs **Puppeteer** to refresh the catalog. The browser loads the resulting JSON and handles search, filtering and pagination in JavaScript.
+### JavaScript · Automation and geometry
 
-[Browse watches](https://alyaadil6775.github.io/site/watches.html) · [Source](https://github.com/alyaadil6775/site) · [Catalog workflow](https://github.com/alyaadil6775/site/blob/main/.github/workflows/scrape.yml)
+- **[Saleh Jewelers](https://alyaadil6775.github.io/site/watches.html)** — I contributed to a searchable watch catalog. A [scheduled GitHub Actions workflow](https://github.com/alyaadil6775/site/blob/main/.github/workflows/scrape.yml) runs Puppeteer twice a day to refresh the inventory.
+- **[Dukaan Ring Studio](https://alyaadil6775.github.io/ring-builder/)** — I built a React and Three.js configurator that [calculates spacing](https://github.com/alyaadil6775/ring-builder/blob/main/src/settingSpacing.js) independently on each side of a center stone. [Regression tests](https://github.com/alyaadil6775/ring-builder/blob/main/tests/settingSpacing.test.mjs) check how different shapes fit together.
