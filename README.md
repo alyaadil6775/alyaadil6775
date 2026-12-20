@@ -1,6 +1,6 @@
-![@alyaadil6775 | JavaScript, React, Python and Java | GitSkins](./profile.svg)
+![Aly Aadil Salewala | JavaScript, React, Python and Java | GitSkins](./profile.svg)
 
-## Software engineer
+## Software engineer · [LinkedIn](https://www.linkedin.com/in/aly-aadil-salewala)
 
 I build web applications for jewelry design and retail. My recent work focuses on 3D geometry, interactive product previews and catalog automation.
 
