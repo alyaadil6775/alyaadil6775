@@ -1,4 +1,4 @@
-![GitSkins profile banner for @alyaadil6775](https://www.gitskins.com/api/section/hero?username=alyaadil6775&theme=github-dark&style=aura)
+![@alyaadil6775 | JavaScript, React, Python and Java | GitSkins](./profile.svg)
 
 ## Software engineer
 
